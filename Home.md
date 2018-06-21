@@ -35,7 +35,7 @@
   - https://github.com/PaddlePaddle/continuous_evaluation/issues/76
   - https://github.com/PaddlePaddle/continuous_evaluation/wiki/Deploy-CE-platform-on-qianmo
 
-- python api supervise script
+- python api monitor script
   - https://github.com/PaddlePaddle/Paddle/pull/11562
 
 - paddle machine management
