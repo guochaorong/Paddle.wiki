@@ -25,3 +25,18 @@
   - https://github.com/PaddlePaddle/Paddle/pull/11317
   - https://github.com/PaddlePaddle/Paddle/pull/11374
   
+
+### guochaorong
+
+- CE duty problem following
+  - https://github.com/PaddlePaddle/paddle-ce-latest-kpis/issues/54
+  - https://github.com/PaddlePaddle/Paddle/issues/11615
+- CE platform migration
+  - https://github.com/PaddlePaddle/continuous_evaluation/issues/76
+  - https://github.com/PaddlePaddle/continuous_evaluation/wiki/Deploy-CE-platform-on-qianmo
+
+- python api supervise script
+  - https://github.com/PaddlePaddle/Paddle/pull/11562
+
+- paddle machine management
+  - http://wiki.baidu.com/pages/viewpage.action?pageId=502089396
