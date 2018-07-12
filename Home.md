@@ -40,3 +40,25 @@
 
 - paddle machine management
   - http://wiki.baidu.com/pages/viewpage.action?pageId=502089396
+
+
+
+### guochaorong
+
+- CE framework
+  - platform migration:
+      - https://github.com/PaddlePaddle/continuous_evaluation/wiki/Deploy-CE-platform-on-qianmo
+      - issue: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/issues/75
+  - weekly report tool of CE:
+      - https://github.com/PaddlePaddle/continuous_evaluation/pull/93
+         
+- CE models 
+  - issue: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/issues/76
+  - fix: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/77
+  - discuss: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/issues/78
+ 
+- CI
+  - fix two agent
+  - add a new qianmo agent 
+
+- paddle machine management
